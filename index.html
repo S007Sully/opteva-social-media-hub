@@ -208,17 +208,17 @@ nav.scrolled{background:rgba(255,255,255,0.97);box-shadow:0 2px 16px rgba(0,0,0,
 @media(max-width:768px){.nav-links a:not(.btn){display:none;}.nav-logo img{height:34px;}.nav-inner{height:64px;}}
 
 /* HERO */
-.hero{padding:150px 0 80px;position:relative;overflow:hidden;background:var(--bg);}
+.hero{padding:150px 0 56px;position:relative;overflow:hidden;background:var(--bg);}
 .hero::before{content:'';position:absolute;top:-200px;right:-200px;width:700px;height:700px;background:radial-gradient(circle,var(--teal-glow) 0%,transparent 70%);pointer-events:none;}
-.hero-inner{position:relative;z-index:1;max-width:800px;}
+.hero-inner{position:relative;z-index:1;max-width:900px;margin:0 auto;text-align:center;}
 .hero h1{color:var(--navy);margin-bottom:22px;}
-.hero h1 span{display:block;background:linear-gradient(135deg,var(--teal-dark),#2E86C1);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
-.hero .subhead{margin-bottom:8px;}
-.credential{margin-top:44px;padding-top:28px;border-top:1px solid var(--border-light);display:flex;align-items:center;gap:16px;max-width:620px;}
+.hero h1 span{display:block;padding-bottom:0.12em;background:linear-gradient(135deg,var(--teal-dark),#2E86C1);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+.hero .subhead{margin:0 auto 8px;}
+.credential{margin:44px auto 0;padding-top:28px;border-top:1px solid var(--border-light);display:flex;align-items:center;justify-content:center;gap:16px;max-width:620px;text-align:left;}
 .credential-num{font-family:'Playfair Display',serif;font-size:46px;font-weight:700;color:var(--navy);line-height:1;flex-shrink:0;}
 .credential-text{font-size:15px;color:var(--text-secondary);line-height:1.6;}
 .credential-text strong{color:var(--navy);font-weight:700;}
-@media(max-width:768px){.hero{padding:120px 0 60px;}}
+@media(max-width:768px){.hero{padding:120px 0 44px;}}
 
 /* DEMO VIDEO: sits between the hero and The Content Line */
 .demo{padding:0 0 88px;background:var(--bg);}
@@ -324,8 +324,8 @@ nav.scrolled{background:rgba(255,255,255,0.97);box-shadow:0 2px 16px rgba(0,0,0,
 /* Booking embed: the calendar lives on the page, so booking never leaves the site.
    min-height keeps it usable if the booking embed's resize script fails to load. */
 .booking-embed{width:100%;max-width:620px;margin:36px auto 0;background:#fff;border-radius:var(--radius-xl);padding:10px;box-shadow:0 18px 60px rgba(0,0,0,0.28);}
-.booking-embed iframe{width:100%;min-height:480px;border:none;display:block;border-radius:16px;}
-@media(max-width:600px){.booking-embed{padding:6px;margin-top:28px;}.booking-embed iframe{min-height:560px;}}
+.booking-embed iframe{width:100%;height:860px;min-height:860px;border:none;display:block;border-radius:16px;}
+@media(max-width:600px){.booking-embed{padding:6px;margin-top:28px;}.booking-embed iframe{height:980px;min-height:980px;}}
 
 /* FOOTER */
 footer{background:var(--bg-off);border-top:1px solid var(--border-light);padding:44px 0 22px;}
@@ -370,7 +370,7 @@ footer{background:var(--bg-off);border-top:1px solid var(--border-light);padding
       <h1>Your clients keep asking for social.<span>You are either turning it down or losing money saying yes.</span></h1>
       <p class="subhead" style="margin-top:24px;">Opteva writes each client's content in that client's own voice and publishes to Facebook, Instagram, YouTube, Pinterest, TikTok and LinkedIn, connected to the tools you already use. You add a revenue line. You do not add a person.</p>
       <p class="cta-note" style="margin-top:12px;max-width:none;">For agencies, marketers, and the service businesses they work for.</p>
-      <div class="cta-block">
+      <div class="cta-block center">
         <a href="#book" class="btn btn-primary btn-lg">See it in action <span class="arrow">&rarr;</span></a>
         <p class="cta-note">20 minutes. Pick any type of business and watch Opteva write in its voice, live. No client names needed.</p>
       </div>
@@ -591,7 +591,7 @@ footer{background:var(--bg-off);border-top:1px solid var(--border-light);padding
       <p class="subhead fade-up">Describe them in a sentence and see their voice written live.</p>
       <p class="cta-note fade-up" style="margin-top:18px;">Pick a time below. No form in between.</p>
       <div class="booking-embed fade-up">
-        <iframe src="https://book.opteva.ai/20" allow="payment" style="width:100%;border:none;overflow:hidden;" scrolling="no" id="d2KmG49HKwyvLOS2HF5G_1787532098748" title="Book 20 minutes with Opteva"></iframe>
+        <iframe src="https://book.opteva.ai/20" allow="payment" style="width:100%;border:none;" scrolling="auto" id="d2KmG49HKwyvLOS2HF5G_1787532098748" title="Book 20 minutes with Opteva"></iframe>
       </div>
       <p class="cta-note fade-up" style="margin-top:18px;">Calendar not loading? <a href="https://book.opteva.ai/20" target="_blank" rel="noopener" style="color:var(--teal);font-weight:600;">Book here instead</a>.</p>
     </div>
